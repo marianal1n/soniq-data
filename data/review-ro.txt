@@ -53,7 +53,7 @@
 
 == Argeș (AG) — 17 posturi pe FM
        87.7  Radio Galaxy                         Câmpulung              (doar pe FM)
-       88.3  Radio ZU                             Pitești                
+       88.3  Radio Zu                             Pitești                (doar pe FM)
        88.4  Pro FM                               Câmpulung              
        89.8  Europa FM                            Câmpulung              
        90.0  Vocea Speranței                      Pitești                
@@ -69,7 +69,7 @@
        94.8  Someș Radio                          Costești               
        95.0  Europa FM                            Pitești                
        95.9  Kiss FM                              Câmpulung              
-       96.6  Radio Orion FM                       Câmpulung              
+       96.6  Radio Orion                          Câmpulung              (doar pe FM)
       100.6  Vocea Speranței                      Câmpulung              
       105.7  Muntenia FM                          Pitești                (doar pe FM)
       107.2  Național FM                          Pitești                
@@ -83,13 +83,13 @@
        89.4  Europa FM                            Târgu Ocna             
        89.6  Radio Maria                          Bacău                  
        89.9  Europa FM                            Onești                 
-       90.3  Radio ZU                             Comănești              
+       90.3  Radio Zu                             Comănești              (doar pe FM)
        90.6  Vibe FM                              Bacău                  
        91.1  Vibe FM                              Onești                 
        91.6  Virgin Radio                         Comănești              
        91.8  Digi FM                              Bacău                  
        92.2  Release                              Onești                 (doar pe FM)
-       92.5  Romantic FM                          Bacău                  
+       92.5  Romantic FM                          Bacău                  (doar pe FM)
        92.7  Ercis FM                             Onești                 
        93.5  Radio Trinitas                       Comănești              
        94.0  RVE Oradea                           Bacău                  
@@ -99,7 +99,7 @@
        96.0  Magic FM                             Bacău                  
        96.8  Radio Trinitas                       Bacău                  
        97.5  Național FM                          Onești                 
-       98.0  Radio ZU                             Bacău                  
+       98.0  Radio Zu                             Bacău                  (doar pe FM)
        98.5  Digi FM                              Comănești              
        98.8  Radio România Actualități            Bacău                  
        99.8  Radio Trinitas                       Moinești               
@@ -121,7 +121,7 @@
        92.1  RVE Oradea                           Oradea                 
        92.6  Favorit FM                           Oradea                 
        93.2  Europa FM                            Oradea                 
-       93.9  Radio ZU                             Oradea                 
+       93.9  Radio Zu                             Oradea                 (doar pe FM)
        95.4  Favorit FM                           Beiuș                  
        95.8  Radio Transilvania                   Aleșd                  
        95.8  Național FM                          Marghita               
@@ -143,7 +143,7 @@
 == Bistrița-Năsăud (BN) — 19 posturi pe FM
        87.9  Sângeorz FM                          Sângeorz-Băi           (doar pe FM)
        88.2  Rock FM                              Bistrița               
-       89.3  Radio Balada                         Bistrița               (doar pe FM)
+       89.3  Radio Balada                         Bistrița               
        90.0  Europa FM                            Bistrița               
        91.5  Radio Transilvania                   Beclean                
        92.0  Kiss FM                              Bistrița               
@@ -156,7 +156,7 @@
        97.3  Radio Impuls                         Bistrița               
        99.3  Magic FM                             Bistrița               
       101.3  Radio România Cultural               Bistrița               
-      102.0  Radio Renașterea                     Bistrița               
+      102.0  Radio Renașterea                     Bistrița               (doar pe FM)
       103.2  Virgin Radio                         Bistrița               
       103.9  Radio România Actualități            Bistrița               
       106.0  Bistrița FM                          Bistrița               
@@ -167,7 +167,7 @@
        88.9  Radio Trinitas                       Botoșani               
        89.7  Kiss FM                              Botoșani               
        91.1  Radio Impuls                         Botoșani               
-       93.1  Radio ZU                             Botoșani               
+       93.1  Radio Zu                             Botoșani               (doar pe FM)
        93.9  Someș Radio                          Dorohoi                
        95.0  Radio Itsy Bitsy                     Botoșani               
        95.6  Radio Trinitas                       Botoșani               
@@ -188,7 +188,7 @@
        89.2  Europa FM                            Brașov                 
        89.5  Radio Rock Săcele Muzică             Săcele                 (doar pe FM)
        89.9  Pro FM                               Brașov                 
-       90.0  Radio ZU                             Predeal                
+       90.0  Radio Zu                             Predeal                (doar pe FM)
        90.2  Star FM                              Făgăraș                
        90.3  Someș Radio                          Rupea                  
        90.9  Radio Clasic FM                      Făgăraș                (doar pe FM)
@@ -204,7 +204,7 @@
        94.6  RVE Brașov                           Brașov                 
        95.8  Național FM                          Brașov                 
        96.4  Sport Total FM                       Brașov                 
-       97.2  Radio ZU                             Brașov                 
+       97.2  Radio Zu                             Brașov                 (doar pe FM)
        98.2  Jurnal FM                            Brașov                 
       100.7  Digi FM                              Brașov                 
       101.1  Sport Total FM                       Predeal                
@@ -229,7 +229,7 @@
 == București (B) — 32 posturi pe FM
        88.0  Radio Impuls                         București              
        88.5  Radio Trinitas                       București              
-       89.0  Radio ZU                             București              
+       89.0  Radio Zu                             București              (doar pe FM)
        89.5  Dance FM                             București              
        90.2  Nostalgia Radio                      București              
        90.8  Magic FM                             București              
@@ -251,7 +251,7 @@
       100.6  One FM Dance                         București              
       100.6  Rock FM                              București              
       101.3  Radio România Cultural               București              
-      101.9  Romantic FM                          București              
+      101.9  Radio Romantic                       București              
       102.8  Pro FM                               București              
       103.4  Radio Seven Educațional              București              (doar pe FM)
       103.8  Digi24 FM                            București              
@@ -267,7 +267,7 @@
        88.2  HIT FM                               Nehoiu                 
        89.7  Vocea Speranței                      Pârscov                
        91.3  Kiss FM                              Buzău                  
-       92.5  Radio ZU                             Buzău                  
+       92.5  Radio Zu                             Buzău                  (doar pe FM)
        93.8  Focus FM                             Buzău                  
        94.7  Digi FM                              Buzău                  
        96.7  Radio Impuls                         Buzău                  
@@ -315,7 +315,7 @@
        89.5  Radio România Actualități            Călărași               
        91.1  Radio România Actualități            Oltenița               
        94.0  Radio Galaxy                         Oltenița               (doar pe FM)
-       94.3  Radio ZU                             Călărași               
+       94.3  Radio Zu                             Călărași               (doar pe FM)
        95.5  Vocea Speranței                      Călărași               
        97.3  Vocea Speranței                      Oltenița               
        99.4  Fresh FM                             Oltenița               (doar pe FM)
@@ -328,7 +328,7 @@
 
 == Cluj (CJ) — 31 posturi pe FM
        87.7  Someș Radio                          Dej                    
-       87.8  Radio ZU                             Cluj-Napoca            
+       87.8  Radio Zu                             Cluj-Napoca            (doar pe FM)
        88.3  Vocea Speranței                      Cluj-Napoca            
        88.3  Agnus Rádió                          Cluj-Napoca            
        88.3  RVE Oradea                           Cluj-Napoca            
@@ -341,7 +341,7 @@
        89.8  Rock FM                              Cluj-Napoca            
        89.9  Radio Transilvania                   Turda                  
        90.4  EBS Radio                            Cluj-Napoca            
-       91.0  Radio Renașterea                     Cluj-Napoca            
+       91.0  Radio Renașterea                     Cluj-Napoca            (doar pe FM)
        91.7  RFI România                          Cluj-Napoca            
        92.2  Rock FM                              Cluj-Napoca            
        92.8  Radio Dor FM                         Cluj-Napoca            (doar pe FM)
@@ -357,7 +357,7 @@
        97.9  Vocea Speranței                      Dej                    
        98.2  Național FM                          Câmpia Turzii          
        98.8  Radio Cluj                           Cluj-Napoca            
-       99.1  Radio Renașterea                     Huedin                 
+       99.1  Radio Renașterea                     Huedin                 (doar pe FM)
        99.8  Pro FM                               Cluj-Napoca            
       100.4  Mária Rádió Erdély                   Cluj-Napoca            
       101.0  Radio România Cultural               Cluj-Napoca            
@@ -388,7 +388,7 @@
        93.9  Digi FM                              Băneasa                
        94.2  Național FM                          Constanța              
        94.7  Radio Doina FM                       Constanța              (doar pe FM)
-       95.1  Radio ZU                             Medgidia               
+       95.1  Radio Zu                             Medgidia               (doar pe FM)
        95.6  Terra Radio                          Cernavodă              
        95.8  Sweet FM                             Eforie                 
        96.2  Digi FM                              Constanța              
@@ -403,7 +403,7 @@
        98.9  Radio Trinitas                       Mangalia               
        99.7  Radio Dobrogea                       Constanța              
       100.1  Radio Constanța                      Constanța              
-      100.6  Radio ZU                             Mangalia               
+      100.6  Radio Zu                             Mangalia               (doar pe FM)
       101.1  Radio Sky                            Constanța              
       101.4  Radio România Actualități            Medgidia               
       102.7  Radio România Actualități            Constanța              
@@ -421,7 +421,7 @@
       106.1  Europa FM                            Constanța              
       106.6  Radio România Actualități            Băneasa                
       107.1  Pro FM                               Mangalia               
-      107.5  Radio ZU                             Constanța              
+      107.5  Radio Zu                             Constanța              (doar pe FM)
 
 == Covasna (CV) — 12 posturi pe FM
        88.0  Rádió GaGa Háromszék                 Târgu Secuiesc         
@@ -441,20 +441,20 @@
       107.2  Rádió GaGa Háromszék                 Sfântu Gheorghe        
 
 == Dâmbovița (DB) — 11 posturi pe FM
-       87.8  Radio ZU                             Moroeni                
+       87.8  Radio Zu                             Moroeni                (doar pe FM)
        88.1  MDI FM                               Târgoviște             (doar pe FM)
        88.7  Radio Guerrilla                      Târgoviște             
        89.2  Național FM                          Târgoviște             
        89.8  White FM                             Târgoviște             (doar pe FM)
        90.5  RVE Oradea                           Târgoviște             
        91.0  Pro FM                               Târgoviște             
-       91.9  Radio ZU                             Titu                   
+       91.9  Radio Zu                             Titu                   (doar pe FM)
        92.8  Fresh FM                             Târgoviște             (doar pe FM)
-       94.4  Radio ZU                             Moreni                 
+       94.4  Radio Zu                             Moreni                 (doar pe FM)
        94.7  Puls FM                              Târgoviște             (doar pe FM)
        98.0  Kiss FM                              Târgoviște             
-       98.5  Radio ZU                             Târgoviște             
-      100.5  Radio ZU                             Găești                 
+       98.5  Radio Zu                             Târgoviște             (doar pe FM)
+      100.5  Radio Zu                             Găești                 (doar pe FM)
       104.5  Radio Itsy Bitsy                     Târgoviște             
 
 == Dolj (DJ) — 22 posturi pe FM
@@ -467,7 +467,7 @@
        94.0  RFI România                          Craiova                
        94.8  Radio Itsy Bitsy                     Craiova                
        95.5  Radio Galaxy                         Craiova                (doar pe FM)
-       95.9  Radio ZU                             Craiova                
+       95.9  Radio Zu                             Craiova                (doar pe FM)
        96.8  HIT FM                               Craiova                
        97.4  Radio Sud Craiova                    Craiova                
        98.0  Kiss FM                              Craiova                
@@ -489,11 +489,11 @@
 == Galați (GL) — 13 posturi pe FM
        87.7  Radio Galați                         Galați                 
        90.8  Kiss FM                              Târgu Bujor            
-       91.0  Radio ZU                             Tecuci                 
+       91.0  Radio Zu                             Tecuci                 (doar pe FM)
        92.0  Digi FM                              Galați                 
        92.4  Lider FM                             Galați                 (doar pe FM)
        92.8  Kiss FM                              Galați                 
-       94.8  Radio ZU                             Galați                 
+       94.8  Radio Zu                             Galați                 (doar pe FM)
        96.5  Radio Trinitas                       Galați                 
        99.1  Magic FM                             Galați                 
        99.7  Antena Satelor                       Târgu Bujor            
@@ -526,7 +526,7 @@
        93.9  Antena Satelor                       Motru                  
        95.4  Digi FM                              Târgu Cărbunești       
        96.2  Radio Accent                         Novaci                 (doar pe FM)
-       97.3  Radio ZU                             Târgu Jiu              
+       97.3  Radio Zu                             Târgu Jiu              (doar pe FM)
        97.8  Radio Târgu Jiu                      Târgu Jiu              
       100.7  Digi FM                              Novaci                 
       102.2  Național FM                          Târgu Jiu              
@@ -577,7 +577,7 @@
        88.4  Vocea Speranței                      Hațeg                  
        88.9  BigFM Deva                           Deva                   
        89.2  Virgin Radio                         Petroșani              
-       89.3  Radio ZU                             Deva                   
+       89.3  Radio Zu                             Deva                   (doar pe FM)
        89.8  Radio Q Hațeg                        Hațeg                  (doar pe FM)
        90.1  Mondo FM Petroșani                   Petroșani              (doar pe FM)
        90.3  Radio Color                          Orăștie                
@@ -612,7 +612,7 @@
       103.4  Radio România Actualități            Deva                   
       104.1  Kiss FM                              Petroșani              
       105.0  Radio România Cultural               Deva                   
-      105.9  Radio ZU                             Petroșani              
+      105.9  Radio Zu                             Petroșani              (doar pe FM)
       107.0  Național FM                          Deva                   
       107.7  Europa FM                            Deva                   
 
@@ -620,7 +620,7 @@
        87.7  Radio Campus                         Slobozia               (doar pe FM)
        88.9  Național FM                          Slobozia               
        89.8  Magic FM                             Ciulnița               
-       90.9  Radio ZU                             Slobozia               
+       90.9  Radio Zu                             Slobozia               (doar pe FM)
        91.7  Orion FM                             Fetești                
        91.8  Fresh FM                             Urziceni               (doar pe FM)
        92.9  Focus FM Regional                    Slobozia               
@@ -637,7 +637,7 @@
        87.8  Pro FM                               Iași                   
        88.3  Ercis FM                             Butea                  
        88.4  Activ FM                             Iași                   
-       89.1  News FM                              Pașcani                (doar pe FM)
+       89.1  News FM Pașcani                      Pașcani                
        90.1  Radio M Plus                         Pașcani                
        91.1  Kiss FM                              Iași                   
        91.1  Magic FM                             Iași                   
@@ -654,7 +654,7 @@
        96.3  Radio Iași                           Iași                   
        97.4  Ercis FM                             Iași                   
        97.9  RFI România                          Iași                   
-       98.6  Romantic FM                          Iași                   
+       98.6  Romantic FM                          Iași                   (doar pe FM)
        99.2  Digi FM                              Iași                   
       100.4  Radio Itsy Bitsy                     Iași                   
       101.1  Radio România Actualități            Iași                   
@@ -663,9 +663,9 @@
       102.7  Kiss FM                              Pașcani                
       103.1  Radio România Cultural               Iași                   
       103.9  Viva FM                              Pașcani                
-      104.0  Radio ZU                             Iași                   
+      104.0  Radio Zu                             Iași                   (doar pe FM)
       105.0  Viva FM                              Iași                   
-      105.3  Radio ZU                             Hârlău                 
+      105.3  Radio Zu                             Hârlău                 (doar pe FM)
       106.5  Europa FM                            Iași                   
       107.4  Viva FM                              Hârlău                 
 
@@ -693,7 +693,7 @@
        96.9  Someș Radio                          Baia Mare              
        97.4  City Rádió                           Sighetu Marmației      
        98.1  Maramureș FM Văratec                 Baia Mare              (doar pe FM)
-       98.5  Radio ZU                             Baia Mare              
+       98.5  Radio Zu                             Baia Mare              (doar pe FM)
       100.1  Radio România Cultural               Baia Mare              
       100.8  Radio România Cultural               Baia Mare              
       101.4  Maramureș FM                         Borșa                  (doar pe FM)
@@ -737,7 +737,7 @@
        96.0  Radio Târgu Mureș                    Târgu Mureș            
        96.3  City Rádió                           Reghin                 
        97.1  Erdély FM                            Târgu Mureș            
-       98.0  Radio ZU                             Târgu Mureș            
+       98.0  Radio Zu                             Târgu Mureș            (doar pe FM)
        98.6  Radio Reîntregirea                   Târgu Mureș            
       100.0  Dance FM                             Târgu Mureș            
       100.4  Radio Transilvania                   Luduș                  
@@ -749,7 +749,7 @@
       104.9  Radio România Cultural               Târgu Mureș            
       105.4  Rock FM                              Sighișoara             
       105.6  Vocea Speranței                      Târgu Mureș            
-      105.9  Radio ZU                             Sighișoara             
+      105.9  Radio Zu                             Sighișoara             (doar pe FM)
       106.4  Radio Impuls                         Târgu Mureș            
       107.1  Radio As                             Târnăveni              (doar pe FM)
       107.3  Kiss FM                              Sighișoara             
@@ -759,7 +759,7 @@
        87.9  Radio Maria                          Roman                  
        88.1  Kiss FM                              Piatra Neamț           
        88.6  Radio M Plus                         Piatra Neamț           
-       89.3  Radio ZU                             Piatra Neamț           
+       89.3  Radio Zu                             Piatra Neamț           (doar pe FM)
        89.8  Ercis FM                             Piatra Neamț           
        91.0  Radio Guerrilla                      Roman                  
        91.2  Radio Trinitas                       Piatra Neamț           
@@ -786,7 +786,7 @@
 == Olt (OT) — 9 posturi pe FM
        89.1  Radio Itsy Bitsy                     Slatina                
        90.3  Radio Galaxy                         Slatina                (doar pe FM)
-       92.4  Radio ZU                             Slatina                
+       92.4  Radio Zu                             Slatina                (doar pe FM)
        93.8  Kiss FM                              Caracal                
        94.1  Pro FM                               Slatina                
        94.6  Kiss FM                              Slatina                
@@ -800,7 +800,7 @@
 == Prahova (PH) — 19 posturi pe FM
        88.3  Radio Impuls                         Ploiești               
        88.6  Radio Impuls                         Câmpina                
-       90.5  Radio ZU                             Bușteni                
+       90.5  Radio Zu                             Bușteni                (doar pe FM)
        92.8  Kiss FM                              Ploiești               
        93.3  Radio Itsy Bitsy                     Ploiești               
        93.3  Pro FM                               Sinaia                 
@@ -821,7 +821,7 @@
       103.6  Radio Impuls                         Sinaia                 
       104.1  Radio România Cultural               Ploiești               
       104.7  Kiss FM                              Sinaia                 
-      105.7  Radio ZU                             Ploiești               
+      105.7  Radio Zu                             Ploiești               (doar pe FM)
       107.5  Europa FM                            Ploiești               
 
 == Satu Mare (SM) — 15 posturi pe FM
@@ -851,7 +851,7 @@
        88.1  Radio România Actualități            Zalău                  
        89.6  Radio Cluj                           Zalău                  
        90.3  Favorit FM                           Zalău                  
-       90.8  Power FM                             Zalău                  (doar pe FM)
+       90.8  Power FM Romania                     Zalău                  
        91.5  Kiss FM                              Zalău                  
        92.5  Radio Maria                          Zalău                  
        93.1  Radio Trinitas                       Zalău                  
@@ -886,7 +886,7 @@
        95.4  Radio Cluj                           Sibiu                  
        95.9  Vocea Speranței                      Mediaș                 
        96.1  Radio Galaxy                         Sibiu                  (doar pe FM)
-       96.6  Radio ZU                             Sibiu                  
+       96.6  Radio Zu                             Sibiu                  (doar pe FM)
        97.2  Radio Transilvania                   Mediaș                 
        97.5  Radio Itsy Bitsy                     Sibiu                  
        98.3  City FM - Sibiu                      Sibiu                  (doar pe FM)
@@ -915,7 +915,7 @@
        93.9  Radio Guerrilla                      Vatra Dornei           
        94.2  RVE Oradea                           Suceava                
        94.8  Radio Trinitas                       Putna                  
-       95.3  Radio ZU                             Suceava                
+       95.3  Radio Zu                             Suceava                (doar pe FM)
        96.0  Radio România Actualități            Suceava                
        97.1  Virgin Radio                         Suceava                
        97.8  Viva FM                              Fălticeni              
@@ -928,7 +928,7 @@
       100.4  Impact FM                            Suceava                (doar pe FM)
       100.7  Vocea Speranței                      Câmpulung Moldovenesc  
       100.7  Radio România Actualități            Vatra Dornei           
-      101.0  Radio ZU                             Putna                  
+      101.0  Radio Zu                             Putna                  (doar pe FM)
       101.6  Radio România Cultural               Suceava                
       102.2  Kiss FM                              Suceava                
       102.7  Europa FM                            Câmpulung Moldovenesc  
@@ -980,7 +980,7 @@
        92.2  RVE Oradea                           Timișoara              
        93.3  Radio Banat Link                     Timișoara              
        93.9  Radio Impuls                         Timișoara              
-       95.0  Radio ZU                             Timișoara              
+       95.0  Radio Zu                             Timișoara              (doar pe FM)
        95.2  Radio Trinitas                       Făget                  
        95.5  Național FM                          Lugoj                  
        96.1  Național FM                          Timișoara              
@@ -999,12 +999,12 @@
 == Tulcea (TL) — 16 posturi pe FM
        87.8  Radio Guerrilla                      Mila 23                
        88.3  Radio Itsy Bitsy                     Topolog                
-       88.9  Radio ZU                             Mahmudia               
+       88.9  Radio Zu                             Mahmudia               (doar pe FM)
        89.2  Radio Trinitas                       Sulina                 
        89.5  Radio Itsy Bitsy                     Tulcea                 
        89.9  RFM Sfântu Gheorghe                  Sfântu Gheorghe        (doar pe FM)
        90.2  Vibe FM                              Tulcea                 
-       90.6  Radio ZU                             Topolog                
+       90.6  Radio Zu                             Topolog                (doar pe FM)
        90.9  Europa FM                            Mahmudia               
        91.4  Radio Impuls                         Tulcea                 
        93.0  Radio Constanța                      Tulcea                 
@@ -1014,7 +1014,7 @@
        99.4  Radio România Actualități            Tulcea                 
       100.5  Radio România Actualități            Mahmudia               
       100.9  Radio România Actualități            Sulina                 
-      101.8  Radio ZU                             Tulcea                 
+      101.8  Radio Zu                             Tulcea                 (doar pe FM)
       102.0  Radio România Cultural               Mahmudia               
       103.0  Radio România Cultural               Topolog                
       103.2  Antena Satelor                       Sulina                 
@@ -1036,7 +1036,7 @@
        94.5  Radio Iași                           Huși                   
        95.2  Radio Guerrilla                      Vaslui                 
        95.7  Digi FM                              Bârlad                 
-       97.3  Radio ZU                             Bârlad                 
+       97.3  Radio Zu                             Bârlad                 (doar pe FM)
        97.6  Smile FM Romania                     Huși                   
       100.0  Europa FM                            Bârlad                 
       100.3  Europa FM                            Vaslui                 
@@ -1047,10 +1047,10 @@
       103.7  Radio România Cultural               Huși                   
       103.9  Radio România Actualități            Bârlad                 
       104.9  Radio Impuls                         Bârlad                 
-      105.5  Radio ZU                             Negrești               
+      105.5  Radio Zu                             Negrești               (doar pe FM)
       106.1  Radio România Actualități            Vaslui                 
       106.7  Radio Trinitas                       Vaslui                 
-      107.2  Radio ZU                             Vaslui                 
+      107.2  Radio Zu                             Vaslui                 (doar pe FM)
 
 == Vâlcea (VL) — 19 posturi pe FM
        88.0  Antena Satelor                       Drăgășani              
@@ -1062,7 +1062,7 @@
        93.6  Radio Trinitas                       Râmnicu Vâlcea         
        94.3  Digi FM                              Râmnicu Vâlcea         
        95.1  HIT FM                               Horezu                 
-       95.7  Radio ZU                             Râmnicu Vâlcea         
+       95.7  Radio Zu                             Râmnicu Vâlcea         (doar pe FM)
        96.4  Radio Galaxy                         Râmnicu Vâlcea         (doar pe FM)
        97.0  Sweet FM                             Râmnicu Vâlcea         
        97.9  Europa FM                            Voineasa               
@@ -1079,7 +1079,7 @@
 == Vrancea (VN) — 17 posturi pe FM
        88.2  RVE Oradea                           Soveja                 
        88.7  Kiss FM                              Focșani                
-       89.4  Radio ZU                             Focșani                
+       89.4  Radio Zu                             Focșani                (doar pe FM)
        90.0  Digi FM                              Focșani                
        91.5  Vocea Speranței                      Adjud                  
        93.0  Radio Trinitas                       Panciu                 
@@ -1097,17 +1097,20 @@
       107.2  Magic FM                             Adjud                  
 
 == Nume CNA fără flux online găsit
+    47  RADIO ZU
     15  RADIO GALAXY
      6  FRESH FM
      4  ALT FM
+     3  RADIO RENAȘTEREA
      3  RADIO DOR FM
+     2  ROMANTIC FM
+     2  RADIO ORION
      2  RADIO DELTA
      2  RADIO CAMPUS
      2  ARAD FM
      1  RADIO EVENIMENT
      1  CITY FM - ALBA IULIA
      1  MARAMUREȘ FM BAIA MARE
-     1  RADIO BALADA
      1  MARAMUREȘ FM
      1  BRĂILA DENS FM
      1  ORTODOXIA
@@ -1132,7 +1135,6 @@
      1  RADIO ACCENT
      1  RELEASE
      1  MELODY FM
-     1  NEWS FM
      1  MONDO FM PETROȘANI
      1  KAPITAL FM
      1  RADIO 1
@@ -1159,7 +1161,5 @@
      1  HIT FM HARGHITA
      1  MARAMUREȘ FM VĂRATEC
      1  RFM VÂRVORU DE JOS
-     1  RADIO ORION
      1  RADIO DORNA
-     1  POWER FM
      1  ANTENA SIBIULUI
