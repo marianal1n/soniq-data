@@ -1,27 +1,26 @@
-n --  Antena Satelor                                                populara,stiri             mp3* http://89.238.227.6:8042/
+n --  Antena Satelor                                                populara,stiri             aac* https://stream4.srr.ro:8443/antena-satelor
 n --  Dance FM                                                      dance                      mp3* https://edge126.rcs-rds.ro/profm/dancefm.mp3
-n --  Digi FM                                                       pop,stiri                  mp3* http://edge76.rdsnet.ro:84/digifm/digifm.mp3
+n --  Digi FM                                                       pop,stiri                  mp3* https://edge76.rcs-rds.ro/digifm/digifm.mp3
 n --  Digi24 FM                                                     stiri                      mp3* https://edge76.rcs-rds.ro/digifm/digi24fm.mp3
-n --  Europa FM                                                     pop,stiri                  aac* https://astreaming.edi.ro:8443/EuropaFM_aac
-n --  Gold FM                                                       oldies                     aac* http://80.86.106.110:8002/
+n --  Europa FM                                                     pop,stiri                  aac* http://astreaming.europafm.ro:8000/europafm_aacp48k
+n --  Gold FM                                                       oldies                     mp3* https://live.radiogoldfm.ro:8443/WP.mp3
 n --  Kiss FM                                                       pop,dance                  aac* https://live.kissfm.ro/kissfm.aacp
 n --  Magic FM                                                      oldies,pop                 aac* https://live.magicfm.ro/magicfm.aacp
-n --  Național FM                                                   populara,pop               aac* http://live3.nationalfm.ro:8001/
+n --  Național FM                                                   populara,pop               aac* http://live2.nationalfm.ro:8001/
 n --  Pro FM                                                        pop                        mp3* https://edge126.rcs-rds.ro/profm/profm.mp3
 n --  Radio Guerrilla                                               rock                       aac* https://live.guerrillaradio.ro:8443/guerrilla.aac
 n --  Radio Impuls                                                  pop                        mp3* https://live.radio-impuls.ro/stream
 n --  Radio Itsy Bitsy                                              copii                      aac* http://live.itsybitsy.ro:8000/itsybitsy
 n --  Radio Maria                                                   crestin                    mp3* https://dreamsiteradiocp2.com/proxy/rmromania2?mp=/stream
-n --  Radio România Actualități                                     stiri,pop                  aac* http://89.238.227.6:8006/;
+n --  Radio România Actualități                                     stiri,pop                  aac* https://stream4.srr.ro:8443/romania-actualitati
 n --  Radio România Cultural                                        stiri,clasica              aac* https://stream4.srr.ro:8443/romania-cultural
-n --  Radio România Internațional                                   stiri                      mp3* http://stream2.srr.ro:8052/;
+n --  Radio România Internațional                                   stiri                      mp3* http://stream2.srr.ro:8052/
 n --  Radio România Muzical                                         clasica                    aac* http://stream2.srr.ro:8026/
 n --  Radio Trinitas                                                crestin                    aac* https://live.radiotrinitas.ro:8003/;stream.nsv
 n --  Radio ZU                                                      pop,dance                  aac* http://zuicast.digitalag.ro:9420/zu
 n --  Realitatea FM                                                 stiri                      mp3* https://shout.realitatea.net:8001/rfmweb
 n --  RFI România                                                   stiri,pop                  aac* http://asculta.rfi.ro:9128/live.aac
-n --  Rock FM                                                       rock                       aac* https://live.rockfm.ro/rockfm.aacp
-n --  Romantic FM                                                   oldies                     hls  https://ivm.antenaplay.ro/liveaudio/radioromantic/playlist.m
+n --  Rock FM                                                       rock                       aac* https://live.rockfm.ro/rockfm.aacp#W
 n --  Sport Total FM                                                stiri                      hls  https://livesptfm.com/SPTFM/Live/chunklist.m3u8
 n --  Vibe FM                                                       pop                        aac* https://astreaming.vibefm.ro:8443/vibe_ro64
 n --  Virgin Radio                                                  pop,hiphop                 aac* https://astreaming.edi.ro:8443/VirginRadio_aac
@@ -42,6 +41,8 @@ l BC  GFM Romania                        Bacău              90.1    populara   
 l BT  Glasul Nordului                    Darabani                   populara,stiri             mp3* https://ssl.asculta.live/8096/stream
 l HR  Gyergyói Székely Rádió             Gheorgheni                 maghiar                    mp3* http://szekelyradio.top:8000/;
 l AB  HIT FM Alba                        Alba Iulia         88.6    pop,oldies                 mp3* https://radio.sonicpanel.ro/8082/stream
+l AR  Joy FM                             Arad               93.4    pop,stiri                  mp3* http://82.76.219.237:8000/JoyFm
+l TM  Joy FM                             Lugoj              90.2    pop,stiri                  mp3* http://82.76.219.237:8000/lugoj
 l BT  Jurnal FM                          Hudești                    dance,populara,stiri       mp3* https://ssl.radios.show/8008/;
 l CJ  Kolozsvári Rádió                   Cluj-Napoca                maghiar,stiri              mp3* http://89.238.227.6:8386/
 l AG  Leordeni FM                        Leordeni           106.8   manele,populara            mp3* https://ssl.radios.show/8002/;
@@ -59,7 +60,7 @@ l CJ  Paprika Rádió                      Cluj-Napoca        95.1    pop,maghia
 l BH  Plusz FM Margitta                  Marghita           105.5   stiri                      mp3* https://stream2.radiotransilvania.ro/Margitta
 l BH  Plusz FM Nagyvárad                 Oradea             89.6    stiri                      mp3* https://stream2.radiotransilvania.ro/Nagyvarad
 l CV  Profi Rádió                        Târgu Secuiesc             pop,maghiar                mp3* http://93.115.174.139:8000/stream
-l CJ  Radio 2 Turda                      Turda                      pop,jazz                   mp3* https://stream-178.surfernetwork.com/m4mtgf5t5s8uv?zt=eyJhbG
+l CJ  Radio 2 Turda                      Turda                      pop,jazz                   mp3* https://stream-204.surfernetwork.com/m4mtgf5t5s8uv?zt=eyJhbG
 l BV  Radio Accent Oltenia               Făgăraș            96.2                               mp3* http://86.122.157.14:8900/stream.nsv
 l BV  Radio Antena Brașovului            Brașov                                                mp3* http://streaming.radiomures.ro:8302/
 l AR  Radio Arad                         Arad               99.1    pop,stiri                  aac* http://radioarad.arad1.ro:8000/radio-arad
@@ -67,11 +68,12 @@ l AG  Radio Argeș Expres FM              Curtea de Argeș    94.6    populara  
 l BN  Radio Balada                       Bistrița           89.3    populara,stiri             mp3  http://94.52.142.229:85/broadwave.mp3
 l TM  Radio Banat Link                   Timișoara          93.3                               mp3* http://banatlink.go.ro:8080/
 l AB  Radio Blaj                         Blaj               96.2    crestin                    mp3* http://ssl.asculta.live:8016/stream
+l BZ  Radio Boom Gold                    Buzău              96.7    pop,oldies                 mp3* https://stream.radioboom.ro:8500/radio.mp3
 l BZ  Radio Boom House Music             Buzău              102.3   dance                      mp3* https://stream.radioboom.ro:8530/radio.mp3
 l BZ  Radio Boom Rock                    Buzău              95.3    rock                       mp3* https://stream.radioboom.ro:8520/radio.mp3
-l CJ  Radio Cluj                         Cluj-Napoca                stiri,pop                  mp3* http://89.238.227.6:8384/
-l BC  Radio ConectFm                     Onești             97.5    pop,dance                  mp3* https://stream-178.surfernetwork.com/v9wqm1gztk8uv?zt=eyJhbG
-l CT  Radio Constanța                    Constanța                  stiri,pop                  mp3* http://89.238.227.6:8332/
+l CJ  Radio Cluj                         Cluj-Napoca                stiri,pop                  mp3* http://stream4.srr.ro:8008/radio-cluj
+l BC  Radio ConectFm                     Onești             97.5    pop,dance                  mp3* https://stream-204.surfernetwork.com/v9wqm1gztk8uv?zt=eyJhbG
+l CT  Radio Constanța                    Constanța                  stiri,pop                  mp3* http://89.238.227.6:8332/;stream/1
 l AG  Radio Costești                     Costești           94.8    stiri                      mp3* http://play.wrhradios.com:8024/stream
 l AB  Radio Energy Cugir                 Cugir              87.9    pop,dance,rock             mp3* https://sonicssl.namehost.ro/8790/stream
 l CJ  Radio FIR                          Dej                96.2    pop,dance                  aac* https://sonic1-rbx.cloud-center.ro:8060/stream
@@ -82,15 +84,14 @@ l CV  Rádió GaGa Háromszék               Sfântu Gheorghe            pop,mag
 l MS  Rádió GaGa Marosszék               Târgu Mureș                pop,stiri,maghiar          mp3  https://stream.igenbiza.com/vas
 l HR  Rádió GaGa Udvarhelyszék           Odorheiu Secuiesc          pop,maghiar                mp3  https://stream.igenbiza.com/udv
 l IS  Radio Iași                         Iași                       stiri,pop                  mp3* http://89.238.227.6:8202/
-l CJ  Radio Killer Turda                 Turda                      stiri                      mp3* https://s47.myradiostream.com:16234/listen.mp3?nocache=17972
+l CJ  Radio Killer Turda                 Turda                      stiri                      mp3* https://s47.myradiostream.com:16234/listen.mp3?nocache=17978
 l NT  Radio M Plus                       Târgu Neamț                                           aac* https://s4.ssl-stream.com:7880/live
 l BV  Radio M Plus                       Făgăraș                                               aac* https://s4.ssl-stream.com/listen/radio_mplus_fm/live
 l CJ  Radio Mellomania                   Cluj-Napoca        96.3    dance                      mp3* https://radio.sonicpanel.ro/8036/stream
-l DJ  Radio Oltenia Craiova              Craiova                    stiri,populara             mp3* http://stream2.srr.ro:8370/;stream.mp3
-l CJ  Radio Renașterea                   Cluj-Napoca        91.0    crestin                    mp3* https://cast1.asurahosting.com/proxy/arhiepis/stream
+l DJ  Radio Oltenia Craiova              Craiova                    stiri,populara             mp3* http://89.238.227.6:8370/
 l CS  Radio Reșița                       Reșița                     stiri,pop                  aac* https://stream4.srr.ro:8443/radio-resita
 l BV  Radio România Brașov FM            Brașov                     stiri,pop                  mp3* http://stream2.srr.ro:8210/;
-l B   Radio România București FM         București                  stiri,pop                  aac* https://stream4.srr.ro:8443/bucuresti-fm
+l B   Radio România București FM         București                  stiri,pop                  mp3* http://89.238.227.6:8032/;stream/1
 l MM  Radio Sighet                       Sighetu Marmației          stiri,populara             mp3* http://89.238.227.6:8390/%7CRadio
 l CT  Radio Sky                          Constanța          101.1   pop,dance,oldies           mp3* https://live.radiosky.ro/radiosky.mp3
 l BN  Radio Someș                        Bistrița           96.6    populara,stiri             aac* https://radio.mediacp.eu/stream/radiosomes
@@ -100,15 +101,10 @@ l TM  Radio Timișoara                    Timișoara                  stiri,pop 
 l CJ  Radio Transilvania                 Turda              89.9    stiri                      mp3* https://stream2.radiotransilvania.ro/Cluj
 l BH  Radio Transilvania                 Aleșd              95.8    pop,stiri,populara         mp3* https://stream2.radiotransilvania.ro/Oradea
 l BN  Radio Transilvania                 Beclean            91.5    pop,stiri,populara         mp3* https://stream2.radiotransilvania.ro/Bistrita
-l MM  Radio Transilvania                 Baia Mare          106.1                              mp3* https://stream2.radiotransilvania.ro/BaiaMare
-l MS  Radio Transilvania                 Luduș              100.4                              mp3* https://stream2.radiotransilvania.ro/Ludus
-l SB  Radio Transilvania                 Mediaș             97.2                               mp3* https://stream2.radiotransilvania.ro/Medias
-l SM  Radio Transilvania                 Satu Mare          99.0                               mp3* https://stream2.radiotransilvania.ro/SatuMare
-l SJ  Radio Transilvania                 Zalău              94.6                               mp3* https://stream2.radiotransilvania.ro/Zalau
 l CJ  Radio Turda                        Turda              107.7   pop                        mp3* https://live.aftech.ro/radio/8010/radio.mp3
 l CT  Radio Vacanța                      Constanța                  pop,oldies                 mp3* http://89.238.227.6:8330/
 l BV  RVE Brașov                         Brașov             94.6    crestin                    mp3* https://stream.rve-brasov.ro/rvebv.mp3
-l BH  RVE Oradea                         Oradea             92.1    stiri,crestin              mp3* http://162.244.80.32:6700/
+l BH  RVE Oradea                         Oradea             92.1    crestin                    mp3* http://162.244.80.32:6700/;stream.mp3
 l SM  RVE Satu Mare                      Satu Mare                  crestin                    mp3* http://162.244.80.37:7560/;stream.mp3
 l CV  Sepsi Rádió                        Sfântu Gheorghe            pop,maghiar                mp3* https://stream.sepsiradio.ro:8001/SepsiRadio
 l CV  Siculus Rádió                      Sfântu Gheorghe            pop,maghiar                aac* http://46.214.17.202:8000/radioac3
@@ -124,8 +120,8 @@ l CL  Stil FM Radio                      Călărași           105.5            
 l CL  Stil FM Radio                      Oltenița           88.2                               mp3* https://sonic1-rbx.cloud-center.ro:7020/live
 l CT  Sud Constanța                      Constanța                  pop,populara               mp3* http://asculta.radiosudconstanta.com:8750/stream
 l DJ  Sud Radio                          Craiova            97.4    pop,rock                   mp3  http://radiosud.ro/stream/
+l BV  Super FM                           Brașov             93.8    manele,populara            mp3* https://live.superfm.ro/stream.mp3
 l BV  Super FM                           Făgăraș            88.2    manele,populara            mp3* https://ssl.asculta.live:8308/;
-l BV  Super FM Brasov                    Brașov             93.8    manele,populara            mp3* https://live.superfm.ro/stream.mp3?time=1697692801
 l HR  Szépvíz FM Rádió                   Frumoasa           101.7   maghiar                    mp3* https://szepvizfm.ro:8000/stream
 l CT  T Radio                            Constanța          104.4   populara,crestin           mp3* https://radiot.stream.laut.fm/radio_t
 l GL  Tecuci Radio                       Tecuci             106.1   pop,stiri                  mp3* http://5.2.208.222:8000/stream
@@ -149,17 +145,17 @@ o BV  24 House                           Făgăraș                    dance    
 o B   A-Tentat                           București                  manele                     mp3* http://54.39.28.158:8066/
 o --  Activ FM                                                      pop,stiri                  mp3* https://stream.clever-host.ro/8008/stream
 o --  Activ România                                                 pop,dance                  mp3* https://stream-179.surfernetwork.com/72xsfrg0bfhvv?zt=eyJhbG
-o TM  Acustic Radio                      Timișoara                  clasica                    mp3* https://stream-178.surfernetwork.com/xmgnc6mcwnhvv?zt=eyJhbG
+o TM  Acustic Radio                      Timișoara                  clasica                    mp3* https://stream-204.surfernetwork.com/xmgnc6mcwnhvv?zt=eyJhbG
 o --  Ade FM                                                        manele,hiphop              mp3* https://stream-177.surfernetwork.com/nqjp3rems2rvv?zt=eyJhbG
 o --  Ade FM Radio                                                  manele,hiphop              mp3* https://stream-175.surfernetwork.com/rshamge8mgntv?zt=eyJhbG
 o VN  Adjud FM                           Adjud                      pop,dance,oldies           aac* https://live.adjudfm.ro:8000/adjudfm.aac
-o --  Ady picyu                                                     manele                     mp3* https://stream-178.surfernetwork.com/s5pkvvbd9e9uv?zt=eyJhbG
+o TM  ADN FM                             Timișoara                  rock,jazz,crestin          aac* https://s5.citrus3.com:8828/stream
+o --  Ady picyu                                                     manele                     mp3* https://stream-204.surfernetwork.com/s5pkvvbd9e9uv?zt=eyJhbG
 o --  Agape Radio                                                   crestin                    mp3* https://stream-177.surfernetwork.com/s38pdt9h268uv?zt=eyJhbG
 o --  Alien Club Fantasy                                            pop,dance                  mp3* http://radio.club-fantasy-hub.ro:8000/;
 o BV  Alpimur                            Făgăraș                                               mp3* https://ssl.asculta.live/8444/stream
 o --  Altfel FM                                                                                mp3* https://azuralive.streams.ovh/listen/radioaltfel/320.mp3
 o OT  Andreea VIP Radio                  Slatina                    dance,chill                mp3* https://malaimare.eu/listen/andreea/radio.mp3
-o BV  Antenna Web Bucarest               Făgăraș                                               mp3* https://halo.streamerr.co/listen/italiavera/stream.mp3
 o CT  Après Mer Radio                    Constanța                                             mp3* https://radio.lecymbal.ro/listen/apremer/apremer.mp3
 o AR  Arad1.ro                           Arad                       crestin                    mp3* https://catedrala.arad1.ro:8443/catedrala
 o AR  Aradul Liber                       Arad                       pop,dance                  mp3* https://stream-179.surfernetwork.com/cc1gsm78mg0uv?zt=eyJhbG
@@ -180,7 +176,7 @@ o BR  Balcan Radio Manele                Brăila                     manele     
 o MS  Baraka radio                       Sighișoara                 chill                      mp3* https://ice.streams.ovh:1165/stream
 o --  Biblia Audio                                                  crestin                    mp3* https://panel.radiocaleasprecer.com/radio/8010/radio.mp3
 o HD  BigFM Deva                         Deva                                                  mp3* http://82.208.143.10:8000/;
-o BV  Bistrita FM                        Făgăraș                                               mp3* https://audio-edge-vqwx4.yyz.g.radiomast.io/66f238bb-8b61-41
+o BV  Bistrita FM                        Făgăraș                                               mp3* https://audio-edge-qse4n.yyz.g.radiomast.io/66f238bb-8b61-41
 o BR  Bitter Sweet Music                 Brăila                     pop,chill                  mp3* https://sonicssl.namehost.ro/8520/stream
 o B   Black Rhino Radio                  București                  dance,rock,jazz            aac* https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a
 o BV  BlueFM Romania                     Făgăraș                                               mp3* https://stream-288.surfernetwork.com/b6q4dy0h6ehvv?zt=eyJhbG
@@ -233,16 +229,17 @@ o B   Clasic Radio Vivaldi               București                  clasica    
 o B   Cloud Radio Romania                București                                             mp3* https://live.cloudradio.ro:9400/stream
 o --  Club Radio                                                    dance                      aac* https://live.clubradio.ro/listen/clubradio/live
 o AB  Colț De Suflet                     Alba Iulia                 dance,oldies,populara      mp3* https://dattavolt.com/8056/stream
-o AG  ControL Radio                      Pitești                    pop,dance,jazz             mp3* https://stream-178.surfernetwork.com/h9b6u7f4gc9uv?zt=eyJhbG
+o AG  ControL Radio                      Pitești                    pop,dance,jazz             mp3* https://stream-204.surfernetwork.com/h9b6u7f4gc9uv?zt=eyJhbG
 o --  Cozy FM                                                       pop,chill                  mp3* https://live.cozyfm.ro:8010/live
-o --  crimeantatar                                                                             mp3* https://stream-178.surfernetwork.com/4dffquvq9eeuv?zt=eyJhbG
+o --  CRI.MA Radio 24/7                                             jazz,chill,hiphop          mp3* https://radio.crimamusic.com/stream
+o --  crimeantatar                                                                             mp3* https://stream-204.surfernetwork.com/4dffquvq9eeuv?zt=eyJhbG
 o --  Cross One Radio                                               stiri,crestin              mp3* https://lb01.bpstream.com:8630/;
 o AG  Dacia Pro Argeș                    Pitești                    manele,populara            mp3* http://radio.sonicpanel.ro:8046/stream
-o B   Dark Edge Radio                    București                  rock                       mp3* https://stream.darkedge.ro:8002/stream/1/
+o B   Dark Edge Radio                    București                  rock                       mp3* https://stream.darkedge.ro:8002/stream/3/
 o --  DeeaRadio                                                     dance                      mp3* http://radiocdn.nxthost.com/radio-deea
 o --  Deep House Energy                                             dance                      mp3* https://fra-pioneer01.dedicateware.com:2930/stream
 o B   Deep House Radio                   București                  dance                      mp3* http://live.dancemusic.ro:7000/radio.mp3
-o BV  Deep Radio Hits                    Făgăraș                    pop                        mp3* https://deep-adradio.radioca.st/stream?stationId=8485&publis
+o BV  Deep Radio Hits                    Făgăraș                    pop                        mp3* https://strw3.openstream.co/221?aw_0_1st.collectionid%3D7111
 o AB  DejaVuMusic                        Alba Iulia                 dance                      mp3* https://stream-176.surfernetwork.com/yrs7fychej9vv?zt=eyJhbG
 o B   DHR FM                             București                  chill                      mp3* https://streaming.xtservers.com/listen/lounge/lounge.mp3
 o BV  Digi 24 FM                         Făgăraș                                               mp3* https://edge126.rcs-rds.ro/digifm/digi24fm.mp3
@@ -275,12 +272,12 @@ o OT  Francisca Classical Radio          Slatina                    clasica     
 o GR  Frăsinești Radio                   Giurgiu                    manele                     mp3* https://stream-175.surfernetwork.com/mpmilx1n4yuuv?zt=eyJhbG
 o B   Free FM Bucarest                   București                  oldies                     mp3* https://rocafmadrid.radioca.st/
 o B   Free FM Rock București             București                  rock                       mp3* https://freefmrock.radioca.st/stream
+o --  Frequency Therapy Radio                                       dance,jazz                 mp3* https://radio.sonicpanel.ro:8182/stream
 o B   FUN Radio Romania                  București                  pop,oldies                 mp3* http://online.webcastradio.ro/fun
-o HR  FunFM                              Miercurea Ciuc             pop                        mp3* http://online.funfm.ro:8000/funfm.mp3
-o BV  Funky Radio                        Făgăraș                    jazz                       mp3* https://26313.live.streamtheworld.com:443/SAM05AAC080_SC
-o BH  G Radio                            Oradea                     oldies                     mp3* https://stream-204.surfernetwork.com/0qbqaobm4b9vv?zt=eyJhbG
+o BV  Funky Radio                        Făgăraș                    jazz                       mp3* https://18303.live.streamtheworld.com:443/SAM05AAC080_SC
+o BH  G Radio                            Oradea                     oldies                     mp3* https://stream-287.surfernetwork.com/0qbqaobm4b9vv?zt=eyJhbG
 o --  Getarum Radio                                                 dance,oldies               aac* https://stream.clever-host.ro/8010/stream
-o CJ  Gherla FM                          Gherla                     dance,oldies               mp3* http://89.39.189.52:8000/;
+o CJ  Gherla FM                          Gherla                     dance,oldies               mp3* https://listen.streamaudio.co/proxy/gherlafm/stream
 o CJ  Gherla FM Hits                     Gherla                     pop                        mp3* http://89.39.189.70:8000/stream
 o SB  goFM                               Sibiu                      pop                        mp3* https://live.gofm.ro:2000/stream/goFMro
 o SB  gofm.ro                            Sibiu                      rock,oldies,stiri          mp3* http://live.gofm.ro:9128/
@@ -289,12 +286,12 @@ o --  goLOUNGE                                                      jazz,chill  
 o --  goREBEL                                                       rock                       mp3* https://live.gofm.ro:2000/stream/goREBEL/stream.mp3
 o --  goROCK                                                        rock                       mp3* https://live.gofm.ro:2020/stream/goROCK
 o CL  Groove Calarasi Int.               Călărași                   pop,dance                  mp3* https://stream-176.surfernetwork.com/s6rdspx0tchvv?zt=eyJhbG
-o AR  Hangos Rádió                       Arad                       pop,stiri,maghiar          mp3* https://stream-288.surfernetwork.com/mv62tmd8wp8uv?zt=eyJhbG
+o AR  Hangos Rádió                       Arad                       oldies,maghiar             mp3* https://stream-288.surfernetwork.com/mv62tmd8wp8uv?zt=eyJhbG
 o --  Hard Rock by Rock FM                                          rock                       aac* https://live.rockfm.ro/hard.rock
 o --  Heavy Metal Radio                                             rock                       mp3* http://107.161.126.115:8000/
 o BR  HY Brăila                          Brăila                     populara                   mp3* https://asculta.ascultatare.ro/8034/stream
 o BZ  Interpretul Buzău FM               Buzău                      dance,manele,populara      mp3* http://interpretul.radiofolclorbuzaufm.ro:8910/stream
-o BV  IRO FM                             Făgăraș                                               mp3* https://stream-178.surfernetwork.com/y1316kqn1wzuv?zt=eyJhbG
+o BV  IRO FM                             Făgăraș                                               mp3* https://stream-204.surfernetwork.com/y1316kqn1wzuv?zt=eyJhbG
 o --  Jazz FM Romania                                               jazz                       mp3* https://s4.radio.co/s1e25bf273/listen
 o BV  Joyful Radio                       Făgăraș                                               mp3* https://listen.radioking.com/radio/747262/stream/813904
 o --  Kiss & Chill                                                  chill                      aac* https://dc.digi.live.kissfm.ro/kissnchill
@@ -331,12 +328,12 @@ o --  Magic Party Mix                                               dance,oldies
 o --  Magic Șlagăre                                                 oldies                     aac* https://dc.digi.live.kissfm.ro/slagare
 o --  Magic Sunset                                                  oldies,chill               aac* https://live.magicfm.ro/magic.lite
 o --  Magic Viva Italia                                             pop,oldies                 aac* https://dc.digi.live.kissfm.ro/magic-viva-italia
-o CL  Manastirea Putna                   Mânăstirea                                            mp3* https://www.ortodoxradio.ro:8000/stream48
+o CL  Manastirea Putna                   Mânăstirea                                            aac* https://www.ortodoxradio.ro:8000/stream48
 o BH  Mária Rádió Erdély                 Oradea                     crestin,maghiar            mp3* http://stream.mariaradio.ro:8000/MRE
 o DJ  Marionet Online Radio              Craiova                    rock,jazz,stiri            mp3* https://stream.clever-host.ro/8006/stream
 o --  Marlene Radio                                                 pop,oldies                 mp3* https://live.gofm.ro:2000/stream/MARLENERADIO/stream.mp3
-o --  MB Music Radio                                                pop,dance                  mp3* https://s33.myradiostream.com:16150/listen.mp3?nocache=17972
-o BV  Mega-HIT Romania                   Făgăraș                    pop                        mp3* https://sonicpanel.streaming10.net:10974/
+o --  MB Music Radio                                                pop,dance                  mp3* https://s33.myradiostream.com:16150/listen.mp3?nocache=17978
+o BV  Mega-HIT Romania                   Făgăraș                    pop                        aac* https://sonicpanel.streaming10.net:10974/
 o BV  MegaHit                            Făgăraș                                               aac* https://air.broadcastinggroup.ro:5443/MegaHit
 o --  Metronom FM                                                                              ogg  http://metronom-fm.ro:8000/stream.ogg
 o --  Mind Fuel Radio · Ambient                                     chill                      mp3* https://141-144-200-199.nip.io/radio.mp3
@@ -379,9 +376,9 @@ o --  Radio 90 Hit                                                  pop         
 o --  Radio A-Tentat                                                manele                     mp3* https://ssl.omegahost.ro/8066/stream
 o TR  Radio AI Teleorman                 Alexandria                 rock,jazz,chill            mp3* https://radio.s366.online/api/radio/stream.mp3
 o AB  Radio Alpin Romania                Cugir                      dance,manele,populara      mp3* https://asculta.ascultatare.ro/8042/stream
+o --  Radio Amen                                                    crestin                    mp3* https://radio.ascultatare.ro:8058/stream
 o BV  Radio Andreea Romania              Făgăraș                                               mp3* https://stream-176.surfernetwork.com/jlq4thbucsyvv?zt=eyJhbG
 o BV  Radio Andromeda România            Făgăraș                                               aac* https://radio.sonicpanel.ro/8138/stream
-o BV  Radio Antena Sibiului              Făgăraș                                               mp3* https://stream4.srr.ro:8443/antena-sibiului
 o --  Radio Any Beauty Style                                        pop,dance,chill            mp3* https://radio.anybeautystyle.ro/listen/anybeautystyle/radio.
 o AG  Radio APM Romania                  Pitești                    dance,manele,populara      mp3* https://radio.sonicpanel.ro/9002/stream
 o --  Radio Aquila                                                  pop,dance,oldies           mp3* https://s10.webradio-hosting.com/proxy/schrteam/stream
@@ -406,7 +403,7 @@ o BV  Radio Brașov                       Brașov                               
 o SV  Radio Bucovina                     Rădăuți                    manele                     mp3* http://live.radiobucovina.ro:8000/
 o IF  Radio Cafe RO                      Voluntari                  chill                      aac* http://live.radiocafe.ro:8048/live.aac
 o --  Radio Cafe Romania                                            chill                      aac* https://live.radiocafe.ro/live.aac
-o CL  Radio Călărași                     Călărași                   pop,stiri                  mp3* https://server1.intermediacolombia.com/romaniacalarasi/
+o CL  Radio Calarasi                     Călărași                   stiri                      mp3* https://stream-179.surfernetwork.com/rhavl7oblunvv?zt=eyJhbG
 o --  Radio Calea Spre Cer Live 24/7                                crestin                    mp3* https://panel.radiocaleasprecer.com/radio/8000/radio.mp3
 o CV  Radio Camarad Live                 Sfântu Gheorghe            crestin                    mp3* https://93.115.53.175/live
 o BV  Radio Campus Transilvania          Brașov                                                mp3* https://rct.unitbv.ro/shoutcast/;?sid=1
@@ -428,12 +425,13 @@ o --  Radio Crazy                                                   pop,dance   
 o --  Radio Crazy Romania                                                                      mp3* https://razvcarp1.radioca.st/;:80/;stream.mp3
 o SB  Radio Cuibul Lupilor Albi          Albi                       stiri                      mp3* https://stream-286.surfernetwork.com/7s5mmrtzmuhvv?zt=eyJhbG
 o CJ  Radio Cuvântul Vieții              Cluj-Napoca                pop,crestin                mp3* https://c32.radioboss.fm:8908/stream
-o --  Radio DA                                                      pop,dance,populara         mp3* http://n10.radiojar.com/du8khw2d2wzuv?rj-ttl=5&rj-tok=AAABon
+o --  Radio DA                                                      pop,dance,populara         mp3* http://n0a.radiojar.com/du8khw2d2wzuv?rj-ttl=5&rj-tok=AAABop
+o VN  Radio Dada                         Focșani                    rock,jazz                  mp3* https://live.laris.ro:8004/radiodada128.mp3
 o --  Radio Damblagii                                               pop                        hls  https://radio.rodnuk.com/hls/radio_damblagii/live.m3u8
 o BV  Radio de Cuvant                    Făgăraș                                               mp3* https://streamer.radio.co/sb94ce6fe2/listen
 o BC  Radio Deea                         Onești                     dance                      mp3* https://radiocdn.nxthost.com/radio-deea
 o --  Radio Deep                                                    dance                      mp3* http://live.radiodeep.ro:7500/;
-o BV  Radio Deep Romania                 Făgăraș                                               mp3* http://n08.radiojar.com/8q8770pucfhvv?rj-ttl=5&rj-tok=AAABon
+o BV  Radio Deep Romania                 Făgăraș                                               mp3* http://n0b.radiojar.com/8q8770pucfhvv?rj-ttl=5&rj-tok=AAABop
 o --  Radio Disco Mix                                               pop,oldies                 mp3* https://play.discomix.ro/8002/stream
 o BC  Radio Doamna                       Bacău                      pop,oldies                 mp3* https://stream-179.surfernetwork.com/qu8nargeashvv?zt=eyJhbG
 o CT  Radio Dobrogea                     Constanța                  stiri,crestin              mp3* http://stream.arhivaradiodobrogea.ro:7000/dobrogea
@@ -444,7 +442,7 @@ o IS  Radio Doxologia                    Iași                       crestin    
 o --  Radio Doza Manele                                             manele                     mp3* http://manele.radiodoza.eu:8100/stream
 o --  Radio Doza Urban                                              hiphop                     mp3* https://stream-282.surfernetwork.com/cezx5b1nw98uv?zt=eyJhbG
 o BC  Radio Easy Bacău                   Bacău                                                 mp3* https://ssl.asculta.live/8108/stream
-o --  Radio Eco Natura                                              pop,rock,stiri             mp3* http://n08.radiojar.com/fp5c3fgbyzzuv?rj-ttl=5&rj-tok=AAABon
+o --  Radio Eco Natura                                              pop,rock,stiri             mp3* http://n13.radiojar.com/fp5c3fgbyzzuv?rj-ttl=5&rj-tok=AAABop
 o BV  Radio Ekklesia                     Făgăraș                                               aac* https://sonicssl.namehost.ro/8005/stream
 o --  Radio Elim Air                                                chill,crestin              mp3* http://91.213.11.102:8011/stream_high
 o --  Radio Elim Español                                            crestin                    mp3* http://91.213.11.102:8023/stream_high
@@ -456,14 +454,15 @@ o TM  Radio Etno Vest Timisoara          Timișoara                  populara   
 o BV  Radio Excentric Romania            Făgăraș                                               mp3* https://asculta.radioexcentric.com/8060/stream
 o BV  Radio Exclusiv                     Făgăraș                                               mp3* https://ssl.radios.show/8026/stream
 o --  Radio Fantasy                                                                            mp3* https://s10.webradio-hosting.com/proxy/constant/stream
-o B   Radio Filadelfia Romania           București                  pop,jazz,stiri             aac* https://live.radiofiladelfia.ro/filadelfia_128.aac
+o B   Radio Filadelfia Romania           București                  pop,jazz,stiri             aac* https://asculta.radiofiladelfia.ro/filadelfia_64.aac
 o AR  Radio Flacăra Rusaliilor           Sebiș                      crestin                    mp3* https://stream.radio-flacararusaliilor.ro/stream
 o --  Radio Flo Manele                                              manele                     mp3* https://live.radioflomanele.ro/8084/stream
 o BV  Radio FM                           Făgăraș                                               mp3* https://stream-176.surfernetwork.com/uvkppfwlt9yuv?zt=eyJhbG
 o --  Radio Folclor                                                 populara                   mp3* https://ssl.omegahost.ro/8092/stream
-o BH  Radio Folclor Autentic România     Beiuș                      populara                   mp3* https://stream-178.surfernetwork.com/9gmprxrd6nhvv?zt=eyJhbG
+o BH  Radio Folclor Autentic România     Beiuș                      populara                   mp3* https://stream-204.surfernetwork.com/9gmprxrd6nhvv?zt=eyJhbG
 o BZ  Radio Folclor Buzau                Buzău                      populara                   mp3* https://live.radiofolclorbuzaufm.ro:8910/stream
 o --  Radio Folclor Muntenia                                        populara                   mp3* https://live.radiofolclormuntenia.ro:8008/stream
+o --  Radio Fulger FM                                                                          mp3* https://radio.fulgerhost.ro/listen/radio-fulger-fm/radio.mp3
 o B   Radio FX Net                       București                  pop,dance                  mp3* http://asculta.radiofxnet.ro:8458/;
 o B   Radio G.V. Media                   București                  pop,dance,rock             mp3* http://a13.asurahosting.com:7210/stream
 o --  Rádió GaGa 100% Magyar                                        pop,maghiar                mp3  https://stream.igenbiza.com/hun
@@ -478,7 +477,6 @@ o --  Radio Glasul Ortodoxiei                                       crestin     
 o B   Radio GMusic Dance                 București                  dance                      mp3* https://s10.webradio-hosting.com/proxy/rgmdance/stream
 o B   Radio GMusic Funky                 București                  jazz                       mp3* https://play.webradio-hosting.com:8036/stream
 o B   Radio GMusic Relax                 București                  chill                      mp3* https://play.webradio-hosting.com:8002/stream
-o BV  Radio GoogleVirtual Manele Hit     Făgăraș                    pop,manele                 mp3* https://radio.sonicpanel.ro/8104/stream
 o BN  Radio Gosen Romania                Sângeorz-Băi               crestin                    mp3* https://sp.totalstreaming.net/8125/stream
 o --  Radio Greenstone                                              pop,dance,manele           mp3* https://stream.clever-host.ro/8018/stream
 o --  Radio Greu De Difuzat                                         hiphop                     mp3* https://greudedifuzat.ro/stream/
@@ -491,7 +489,7 @@ o --  Radio Infinit                                                             
 o --  Radio Iubire                                                                             mp3* http://ssl.radios.show:8026/;
 o CS  Radio Kibuț                        Brebu Nou                  jazz                       aac* https://s6.citrus3.com/stream/radiokibut
 o CJ  Radio Kids                         Cluj-Napoca                copii                      mp3* https://live.radiokids.ro/radio
-o CJ  Radio Killer Câmpia Turzii         Câmpia Turzii              pop,dance,oldies           mp3* https://s12.myradiostream.com:17492/listen.mp3?nocache=17972
+o CJ  Radio Killer Câmpia Turzii         Câmpia Turzii              pop,dance,oldies           mp3* https://s12.myradiostream.com:17492/listen.mp3?nocache=17978
 o MS  Rádió KoKo                         Târgu Mureș                pop,oldies,maghiar         mp3* https://az10.yesstreaming.net:8210/radiokoko.mp3
 o MS  Radio Kptv                         Târgu Mureș                rock                       aac* https://nl1.streamingpulse.com/ssl/KPTV
 o --  Radio Lăutaru                                                 populara                   mp3* http://live.radiolautaru.ro:9000/;
@@ -502,7 +500,7 @@ o B   Radio Liberty Mixt                 București                  dance,manel
 o B   Radio Liberty Muzică Românească    București                  pop,oldies                 mp3* https://sonicssl.namehost.ro/7060/stream
 o B   Radio Liberty Oldies               București                  oldies                     mp3* https://sonicssl.namehost.ro/7790/stream
 o B   Radio Liberty Popular              București                  populara                   mp3* https://sonicssl.namehost.ro/7780/stream
-o B   Radio Liberty Slagare              București                  oldies                     mp3* https://sonicssl.namehost.ro/7050/stream
+o B   Radio liberty slagare              București                  oldies                     mp3* https://sonicssl.namehost.ro/7050/stream
 o B   Radio Magia Inimii Tale            București                  manele,jazz                mp3* https://a9.asurahosting.com:7030/radio.mp3
 o SV  Radio Manele HIT                   Suceava                    pop,manele                 mp3* https://pstnet3.shoutcastnet.com:10284/stream
 o --  Radio Manele Premium                                          manele                     mp3* http://88.198.70.25:8894/;
@@ -512,16 +510,14 @@ o BV  Radio Manele Vechi RO              Făgăraș                    manele   
 o --  Radio Maria Romania HUNG.                                     crestin                    aac* http://dreamsiteradiocp4.com:8026/stream
 o BV  Radio Marketescu                   Făgăraș                                               aac* https://s138.radiolize.com/radio/8070/radio.mp3
 o TM  Radio Marketescu House&Minimal     Timișoara                  dance                      aac* https://s31.radiolize.com/radio/8020/radio.mp3
-o TM  Radio Marketescu Rap&Trap          Timișoara                  hiphop                     aac* https://s45.radiolize.com/radio/8060/radio.mp3
 o TM  Radio Marketescu Reggae&Trip-Hop   Timișoara                                             mp3* https://s37.radiolize.com/radio/8100/radio.mp3
-o TM  Radio Marketescu Travel            Timișoara                  pop,dance,oldies           aac* https://s103.radiolize.com:8020/radio.mp3
 o AG  Radio Mioveni                      Mioveni                    populara                   mp3* http://argesmioveninr1.radi0.im:8000/stream
 o AG  Radio Mioveni Live                 Mioveni                    populara                   mp3* http://89.165.247.8:8989/;
 o B   Radio Mirajul Muzicii              București                                             mp3* http://live.radiomiraj.ro:9952/stream
 o BV  Radio Mix Craiova                  Făgăraș                                               mp3* http://livemp3.radiopopular.ro:7777/
 o BV  Radio Mixx Romania                 Făgăraș                                               mp3* https://live.radiomixx.ro:8888/stream
 o --  Radio Momente Magice                                                                     mp3* http://radio.sonicpanel.ro:8070/
-o BV  Radio Muntenia                     Făgăraș                                               aac* https://stream-179.surfernetwork.com/0jnsy1hl4bpuv?zt=eyJhbG
+o BV  Radio Muntenia                     Făgăraș                                               mp3* https://stream-179.surfernetwork.com/0jnsy1hl4bpuv?zt=eyJhbG
 o --  Radio Mynele                                                  manele                     mp3* http://live.radiomynele.ro:8000/;
 o --  Radio Nebunya                                                                            mp3* http://asculta.radionebunya.ro:7575/
 o BT  Radio News România FM              Botoșani                   stiri                      mp3* https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbG
@@ -564,19 +560,19 @@ o BV  Radio Oltencutza                   Făgăraș                             
 o BV  Radio OM Bun                       Făgăraș                                               mp3* https://listen.radioking.com/radio/439625/stream/493772
 o BV  Radio ONE Romania                  Făgăraș                                               mp3* https://radio.sonicpanel.ro/8012/stream
 o BH  Radio Oradea Online                Oradea                     populara                   mp3* https://live.radiooradea.ro:9500/stream
-o BT  Radio Palimaru                     Botoșani                   hiphop                     mp3* https://stream-178.surfernetwork.com/ucv7qkghkf9uv?zt=eyJhbG
+o BT  Radio Palimaru                     Botoșani                   hiphop                     mp3* https://stream-204.surfernetwork.com/ucv7qkghkf9uv?zt=eyJhbG
 o --  Radio Papuc                                                   pop                        mp3* https://stream-177.surfernetwork.com/phcn6lncrj4tv?zt=eyJhbG
 o BV  Radio Party București              Făgăraș                    manele                     mp3* https://ssl.omegahost.ro/8050/stream
 o BV  Radio Pentru Voi                   Făgăraș                                               mp3* https://eu2.fastcast4u.com/proxy/radiopentruvoi?mp=/1
-o BV  Radio Petrecăretzu                 Făgăraș                    populara                   mp3* http://live.radiopetrecaretzu.ro:8383/;
+o BV  Radio Petrecăretzu                 Făgăraș                    populara                   mp3* http://live.radiopetrecaretzu.ro:8383/audio.mp3
 o --  Radio Petrecere                                               manele                     mp3* https://ssl.servereradio.ro/8123/stream
 o AG  Radio Pitesteanu Romania           Pitești                    manele,populara            mp3* https://radio.sonicpanel.ro/8220/stream
 o --  Radio PitesteanuRomania                                       populara                   mp3* https://free.rcast.net/246157
 o AG  radio pitesti 1                    Pitești                    manele                     mp3* https://ssl.radios.show/8050/stream
-o AG  Radio Pitești Rociu                Pitești                    dance,populara             mp3* https://stream-178.surfernetwork.com/7zb4u1eewf9uv?zt=eyJhbG
+o AG  Radio Pitești Rociu                Pitești                    dance,populara             mp3* https://stream-204.surfernetwork.com/7zb4u1eewf9uv?zt=eyJhbG
 o CJ  Radio Play Colinde                 Cluj-Napoca                colinde                    mp3* https://colinde.radioplay.ro/mp3
 o CJ  Radio Play Dance                   Cluj-Napoca                pop,dance                  mp3* https://live3.radioplay.ro/mp3
-o CJ  Radio Play Trance                  Cluj-Napoca                dance                      aac* https://mscp1.gazduireradio.ro/radioplay-trance
+o CJ  Radio Play Trance                  Cluj-Napoca                dance                      mp3* https://trance.radioplay.ro/mp3
 o BZ  Radio Poetic                       Buzău                      pop                        mp3* https://asculta.muzicaok.de:8054/stream
 o PH  Radio Prahova                      Ploiești                   pop,dance                  mp3* https://r2.mediastreaming.ro/listen/rph/radio.mp3
 o --  Radio Pro-B                                                   dance                      mp3* http://live.radioprob.ro:8888/stream
@@ -586,16 +582,15 @@ o BZ  Radio Pro Manele Online 2026       Buzău                      manele     
 o BV  Radio Pro Mix                      Făgăraș                                               mp3* https://servidor14.brlogic.com:7092/live
 o BV  Radio Pro Music                    Făgăraș                                               mp3* https://strw3.openstream.co/1421?aw_0_1st.collectionid%3D457
 o BV  Radio Pro Popular                  Făgăraș                    populara                   mp3* http://live.radiopropopular.com:9998/
-o BV  Radio Proton                       Făgăraș                                               mp3* https://18093.live.streamtheworld.com:443/SP_R3639920_SC
+o BV  Radio Proton                       Făgăraș                                               mp3* https://29327.live.streamtheworld.com:443/SP_R3639920_SC
 o BV  Radio Pur & Simplu Crestin         Făgăraș                    crestin                    mp3* https://listen.radioking.com/radio/257134/stream/301759
 o AB  Radio Reintregirea Alba Iulia      Alba Iulia                                            mp3  https://live.reintregirea.ro/
 o IF  Radio RFM                          Buftea                     pop,stiri                  mp3* https://shout.realitatea.net:8001/mixt
 o B   Radio Romance 21                   București                  pop,oldies                 mp3* https://free.rcast.net/200392
 o B   Radio România 3Net                 București                  pop,rock                   mp3* http://media.3netmedia.ro:8000/Live128
-o --  Radio Romanian Dance                                          dance                      aac  https://asculta.radioromanian.net:8100/;?type=http&nocache=1
-o --  Radio Romantic- Modern Talking                                oldies                     aac* https://stream04.pcradio.app/Modern_Talking-hi
+o --  Radio Romantic- Modern Talking                                oldies                     aac* https://stream02.pcradio.app/Modern_Talking-hi
 o SJ  Radio Sălaj                        Zalău                                                 mp3* https://stream.radiosalaj.ro/listen/radio-salaj/radio.mp3
-o BV  Radio Sekret                       Făgăraș                                               mp3* https://stream-178.surfernetwork.com/0pmns83kyxhvv?zt=eyJhbG
+o BV  Radio Sekret                       Făgăraș                                               mp3* https://stream-204.surfernetwork.com/0pmns83kyxhvv?zt=eyJhbG
 o MM  Radio Semiton                      Baia Sprie                                            aac* https://radiosemiton.com/radio
 o MM  Radio.Sighet.Xyz                   Sighetu Marmației                                     mp3* https://radio.sighet.xyz/listen/radio/radio.mp3
 o TM  Radio Sound TM                     Timișoara                  dance,hiphop               aac* https://radio.radiosoundtm.online/listen/radio_sound_tm/radi
@@ -607,7 +602,6 @@ o AG  Radio Suflet Iubit 2022            Mioveni                    dance,manele
 o BV  Radio Sun Romania                  Făgăraș                                               aac* https://live.radiosun.ro/sunfm
 o --  Radio Super Manele                                            manele                     mp3* https://asculta.muzicaok.de:8046/stream
 o --  Radio Taraf Manele                                            manele                     mp3* http://asculta.radiotaraf.ro:7100/;
-o GJ  Radio Târgu Jiu                    Târgu Jiu                  pop,stiri                  mp3* https://stream.radiotargujiu.ro/stream
 o BR  Radio Teatru România               Brăila                                                mp3* https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbG
 o --  Radio Tequila Dance Romania                                   pop,dance                  mp3* http://dance.radiotequila.ro:7000/;stream.nsv
 o --  Radio Tequila Manele                                          manele                     mp3* http://live.radiotequila.ro:7000/;
@@ -619,13 +613,14 @@ o BV  Radio Traditional Romania Nemesis  Făgăraș                    populara 
 o BH  Radio Trandafirul Rosu             Oradea                     populara                   mp3* https://stream-179.surfernetwork.com/46mdd8ebdchvv?zt=eyJhbG
 o --  Radio Trib                                                    pop,rock                   mp3* https://streams.radio.co/s78f983952/listen
 o B   Radio TukTuk                       București                                             mp3* https://servidor38-3.brlogic.com:7206/live
-o NT  Radio Underland                    Piatra Neamț               pop                        mp3* https://radio.underland.team/radio/8000/radio.mp3
+o NT  Radio Underland                    Piatra Neamț               pop,dance,hiphop           mp3* https://radio.underland.team/listen/radio_underland/radio.mp
 o --  Radio Unique                                                                             aac* http://listen.radiounique.ro:8106/live
 o CJ  Radio Valori Românești             Cluj-Napoca                                           mp3* https://securestreams6.autopo.st:2250/stream
 o --  Radio Veselia Folclor                                         populara                   mp3* http://asculta.radioveseliafolclor.com:8232/;
 o --  Radio Vestea Buna                                             crestin                    mp3* http://c34.radioboss.fm:8175/autodj
 o --  Radio VIP                                                     manele                     mp3* http://live1.radiovip.ro:8969/;
 o BV  Radio Viva FM                      Făgăraș                                               mp3* https://cloud.radiosonicpanel.ro:10997/
+o AR  Radio Vocea Creștinilor            Arad                       crestin                    mp3* https://listen.radioking.com/radio/494884/stream/551902
 o BV  Radio Vocea Evangheliei Timişoara  Făgăraș                                               mp3* https://lb01.bpstream.com:8624/rvetm.mp3
 o MM  Radio Vocea Sperantei              Văleni                     crestin                    mp3* https://voceasperanteimm.ro/listen/radio_vocea_sperantei_val
 o --  Radio Vocea Speranței RVS                                     crestin                    mp3* https://live.rvs.ro/play
@@ -639,16 +634,16 @@ o B   Radio ZU ''chiar Merge''           București                             
 o BV  Radio2Nebuni                       Făgăraș                                               mp3* https://online.radioxat.ro/8010/stream
 o --  Radio7ABC                                                     stiri                      mp3* https://desktop-jcf8pp6.taila8446a.ts.net/live
 o BV  Radiocontactfm                     Făgăraș                                               mp3* https://panel.radiocontactfm.ro/8010/stream
-o BV  radiomix2024                       Făgăraș                                               mp3* https://stream-178.surfernetwork.com/mz5gbj5v6uqvv?zt=eyJhbG
+o BV  radiomix2024                       Făgăraș                                               mp3* https://stream-204.surfernetwork.com/mz5gbj5v6uqvv?zt=eyJhbG
 o BV  Radiouri Manele                    Făgăraș                    manele                     mp3* https://play.wrhradios.com/8044/stream
 o BV  RadiovipFM.Ro Manele               Făgăraș                    manele                     mp3* https://radio.sonicpanel.ro/8270/stream
+o AB  Ragnarok AI Music                  Alba Iulia                 pop,dance                  mp3* https://mpc.myradiostream.eu/stream/ragnarokaiinternationalr
 o --  Régió Rádió                                                   stiri,maghiar              mp3* https://stream.regioradio.info:8000/radio.mp3
-o AR  RelaxRO                            Arad                       pop,dance,chill            mp3* https://stream-178.surfernetwork.com/ubbhw7w46mhuv?zt=eyJhbG
+o AR  RelaxRO                            Arad                       pop,dance,chill            mp3* https://stream-204.surfernetwork.com/ubbhw7w46mhuv?zt=eyJhbG
 o CJ  Reménység Hangja Rádió             Cluj-Napoca                crestin,maghiar            aac* https://live.rvs.ro/mg
 o OT  Replay News                        Româna                     stiri                      mp3* https://replaynewsro.ice.infomaniak.ch/replaynewsro-128.mp3
 o --  Replica Radio                                                 pop,oldies,jazz            mp3* https://securestreams.autopo.st:2490/
 o --  Replica Radio Rock                                            rock,jazz,chill            mp3* https://securestreams.autopo.st:2496/
-o HR  Retró Rádió Csíkszereda            Miercurea Ciuc             pop,oldies,maghiar         mp3* http://online.radioretro.ro:8002/RetroRadio.mp3
 o BV  RO-mondo                           Făgăraș                                               mp3* https://stream-177.surfernetwork.com/zbo7q3o5vaotv?zt=eyJhbG
 o --  Rock Ballads                                                  rock                       aac* https://live.rockfm.ro/ballads.rock
 o --  Rock FM Blues                                                 rock,jazz                  aac* https://live.rockfm.ro/blues
@@ -682,26 +677,25 @@ o AG  Stabil Pitești                     Pitești                    manele,pop
 o B   Star FM România                    București                  dance,manele,populara      mp3* https://asculta.muzicaok.de:8060/stream
 o BV  StarFmRomania2022                  Făgăraș                                               mp3* https://stream-175.surfernetwork.com/lfemgmcxqfmuv?zt=eyJhbG
 o BN  Statie de radio crestin            Bistrița                   crestin                    mp3* https://sp.totalstreaming.net:8125/
-o DB  Stil România                       Târgoviște                 manele                     mp3* https://mp3.radiostill.ro:8888/stream
+o DB  Stil România                       Târgoviște                 dance                      mp3* https://dance.radiostill.ro/8166/stream
 o CL  Stres Radio                        Călărași                   manele                     mp3* http://live.radiostres.com:8402/
 o BV  Sunrise 85 FM                      Brașov                                                mp3* https://radio.sunrise85fm.ro/listen/sunrise_85_fm_radio/radi
 o PH  Super FM Manele Prahova            Ploiești                   manele                     mp3* https://asculta.superfmradio.ro/9720/stream
 o IL  Super Manele                       Slobozia                   manele                     mp3* https://stream-179.surfernetwork.com/w8461rwck5zuv?zt=eyJhbG
-o --  Super Popular                                                 populara                   mp3* https://stream-178.surfernetwork.com/8epw07pzm7zuv?zt=eyJhbG
+o --  Super Popular                                                 populara                   mp3* https://stream-204.surfernetwork.com/8epw07pzm7zuv?zt=eyJhbG
 o PH  Super Radio                        Ploiești                   manele                     mp3* http://asculta.muzicaok.de:8046/stream
 o --  Supersonic Radio                                              pop,jazz,populara          mp3* https://s5.radio.co/s08e5c5875/listen
 o B   Superstar VIP                      București                  manele                     mp3* https://asculta.muzicaok.de:8020/stream
 o B   Supravibe Radio                    București                  dance                      aac* https://supraviberadio-radiohosting.radioca.st/stream
 o B   Sweet FM                           București                  dance                      mp3* https://live.gofm.ro:2000/stream/SWEET/stream.mp3
 o B   Sweet Vibes Radio                  București                  dance                      mp3* https://a8.asurahosting.com:7640/stream
-o B   Taraf România                      București                  manele                     mp3* http://live.radiotaraf.ro:8181/
+o B   Taraf România                      București                  colinde                    mp3* http://colinde.radiotaraf.ro:7100/;
 o DB  Târgoviște Radio                   Târgoviște                 dance                      mp3* https://radio.sonicpanel.ro/8212/stream
-o B   Tequila România                    București                  populara                   mp3* https://petrecere.radiotequila.ro/7000/stream
+o B   Tequila România                    București                  dance                      mp3* https://dance.radiotequila.ro/7000/stream
 o NT  Terra FM                           Piatra Neamț               pop,dance                  aac* https://stream.terrafm.ro/stream
 o IS  Terranova Radio                    Iași                       chill,stiri                mp3* https://e20.yesstreaming.net:7410/stream
 o --  TheTigerBeast Radio                                                                      mp3* http://radio.thetigerbeast.ovh:8000/
 o B   Tlig Radio Romania                 București                  crestin                    mp3* https://stream.tligradio.org/listen/romanian/radio.mp3
-o B   TOP Dance România                  București                  pop,dance,oldies           aac* http://radiotopdance.ddns.net:8070/;
 o B   Tradițional Radio                  București                  manele                     mp3* https://radio.ascultatare.ro/7000/stream
 o --  Trance Energy                                                 dance                      mp3* https://fra-pioneer01.dedicateware.com:2990/stream
 o CT  Tranquila Manele România           Constanța                  manele                     mp3* https://live.radiotranquila.net:8032/stream
@@ -722,9 +716,9 @@ o VS  VIP România                        Huși                       manele    
 o MM  Vis de Taină                       Baia Mare                  oldies,jazz,chill          mp3* http://89.39.189.44:8000/;
 o CT  Vivi FM                            Constanța                  dance,populara             mp3* https://free.rcast.net/200690
 o SB  Vocea Credinței                    Mediaș                     crestin                    mp3* https://c26.radioboss.fm:18191/stream
-o IF  Vocea Speranței                    Voluntari                  crestin                    aac* https://live.rvs.ro/playhq
+o IF  Vocea Speranței                    Voluntari                  crestin                    mp3* https://live.rvs.ro/playhq
 o --  Vrtw Radio (Vinyl Rum Tapas and Wi                                                       mp3* https://streamer.radio.co/s17198c529/listen
-o BH  Wasteland Oradea                   Oradea                     dance,rock                 mp3* https://stream-178.surfernetwork.com/f7gkz3hrp0hvv?zt=eyJhbG
+o BH  Wasteland Oradea                   Oradea                     dance,rock                 mp3* https://stream-204.surfernetwork.com/f7gkz3hrp0hvv?zt=eyJhbG
 o CT  Wave Radio                         Constanța                  pop,dance                  aac* https://s2.ssl-stream.com/listen/wave_radio/radio.mp3
 o --  West City Radio                                               pop,oldies                 mp3* https://live.westcityradio.ro:8000/mp3
 o BH  X Radio                            Oradea                     dance,oldies               mp3* https://stream-175.surfernetwork.com/rd0bc4zkbm0uv?zt=eyJhbG
